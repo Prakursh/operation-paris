@@ -9,11 +9,11 @@ An investigation of taxi-hour records from February–March 2025, covering data 
 
 | Mission | Notebook | Approach |
 | --- | --- | --- |
-| 1. Data cleaning | `cleaning.ipynb` | Detect and correct eleven data-quality issues using physical constraints, consistency checks, and distributional evidence. |
-| 2. Exploratory analysis | `eda.ipynb` | Compare train/test distributions, investigate hourly and weekly patterns, examine zone behaviour, identify an anomalous day, and detect the leaking `shift_total_km` feature. |
-| 3. Network detection | `pattern_detection.ipynb` | Screen qualifying taxi pairs, compare stopping behaviour, and distinguish coincidental meetings from persistent periodic patterns. |
-| 4. Prediction | `model_construction.ipynb` | Compare regression and tree-based models using temporal, historical, and shift-level features. |
-| Bonus | `bonus.ipynb` | Examine scheduled meetings during the test period and relate them to the submitted predictions. |
+| 1. Data cleaning | `260106052_cleaning.ipynb` | Detect and correct eleven data-quality issues using physical constraints, consistency checks, and distributional evidence. |
+| 2. Exploratory analysis | `260106052_eda.ipynb` | Compare train/test distributions, investigate hourly and weekly patterns, examine zone behaviour, identify an anomalous day, and detect the leaking `shift_total_km` feature. |
+| 3. Network detection | `260106052_pattern_detection.ipynb` | Screen qualifying taxi pairs, compare stopping behaviour, and distinguish coincidental meetings from persistent periodic patterns. |
+| 4. Prediction | `260106052_model_construction.ipynb` | Compare regression and tree-based models using temporal, historical, and shift-level features. |
+| Bonus | `260106052_bonus.ipynb` | Examine scheduled meetings during the test period and relate them to the submitted predictions. |
 
 ## Key findings
 
@@ -61,15 +61,15 @@ Ensure the original task files `train.csv`, `test.csv`, and `sample_submission.c
 
 Execute the notebooks in order:
 
-1. `cleaning.ipynb` — generates `train_cleaned.csv` and `test_cleaned.csv`.
-2. `eda.ipynb`
-3. `pattern_detection.ipynb`
-4. `model_construction.ipynb` — fits the final models and generates `submission.csv`.
-5. `bonus.ipynb` — evaluates the bonus meeting evidence.
+1. `260106052_cleaning.ipynb` — generates `train_cleaned.csv` and `test_cleaned.csv`.
+2. `260106052_eda.ipynb`
+3. `260106052_pattern_detection.ipynb`
+4. `260106052_model_construction.ipynb` — fits the final models and generates `submission.csv`.
+5. `260106052_bonus.ipynb` — evaluates the bonus meeting evidence.
 
 ## Deliverables
 
-- [Report](Operation_Paris_Submission_Report.pdf) — five-page summary of the cleaning log, EDA, network evidence and modelling.
+- [Report](260106052_Operation_Paris_Submission_Report.pdf) — five-page summary of the cleaning log, EDA, network evidence and modelling.
 - [submission.csv](submission.csv) — 1,334 required predictions in the format `row_id,next_hour_km`.
 - [bonus.md](bonus.md) — bonus mission findings.
 - [requirements.txt](requirements.txt) — pinned environment dependencies.
