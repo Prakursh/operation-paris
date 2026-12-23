@@ -21,7 +21,7 @@ An investigation of taxi-hour records from February–March 2025, covering data 
 - **EDA:** 13 February showed a widespread decline in recorded taxi activity. The evidence supports reduced observed fleet size, although the records alone cannot distinguish an external event from incomplete coverage.
 - **Leakage:** `shift_total_km` contains the full shift total in training but reflects the visible prefix in test. It was excluded from the model.
 - **Network:** taxi 9 is the strongest Ghost candidate, while taxis 426 and 339 are associated with the Contact. Ten qualifying meetings follow a 48-hour cadence at La Defense at 03:00.
-- **Bonus:** three directly observed and two inferred meetings extend the pattern into the test period. The supporting evidence is in [bonus.md](bonus.md).
+- **Bonus:** three directly observed and two inferred meetings extend the pattern into the test period. The supporting evidence is in [260106052_bonus.md](260106052_bonus.md).
 
 ## Model performance
 
@@ -71,5 +71,5 @@ Execute the notebooks in order:
 
 - [Report](260106052_Operation_Paris_Submission_Report.pdf) — five-page summary of the cleaning log, EDA, network evidence and modelling.
 - [submission.csv](submission.csv) — 1,334 required predictions in the format `row_id,next_hour_km`.
-- [bonus.md](bonus.md) — bonus mission findings.
+- [260106052_bonus.md](260106052_bonus.md) — bonus mission findings.
 - [requirements.txt](requirements.txt) — pinned environment dependencies.
